@@ -1,0 +1,101 @@
+from pathlib import Path
+
+# Root folder
+ROOT = "Enterprise-AI-Engineer"
+
+# Folder Structure
+folders = [
+    "01-Python/Day01",
+    "01-Python/Day02",
+    "01-Python/Exercises",
+
+    "02-Java/Collections",
+    "02-Java/Streams",
+    "02-Java/Concurrency",
+    "02-Java/SpringBoot",
+
+    "03-AWS/IAM",
+    "03-AWS/S3",
+    "03-AWS/Lambda",
+    "03-AWS/EKS",
+    "03-AWS/Bedrock",
+
+    "04-Kafka/Producer",
+    "04-Kafka/Consumer",
+    "04-Kafka/Projects",
+
+    "05-TypeScript",
+
+    "06-React/Components",
+    "06-React/Hooks",
+    "06-React/Projects",
+
+    "07-LLM",
+
+    "08-RAG",
+
+    "09-VectorDB",
+
+    "10-LangChain",
+
+    "11-LangGraph",
+
+    "12-MCP",
+
+    "13-AI-Agents",
+
+    "14-Projects",
+
+    "15-SystemDesign",
+
+    "16-Interview",
+
+    "17-Certifications",
+
+    "18-Notes"
+]
+
+# Create folders and README.md
+for folder in folders:
+    folder_path = Path(ROOT) / folder
+    folder_path.mkdir(parents=True, exist_ok=True)
+
+    readme = folder_path / "README.md"
+
+    if not readme.exists():
+        readme.write_text(
+            f"# {folder.split('/')[-1]}\n\n"
+            "Notes, code samples and exercises.\n",
+            encoding="utf-8"
+        )
+
+# Root README
+root_readme = Path(ROOT) / "README.md"
+
+root_readme.write_text(
+"""# Enterprise AI Engineer Roadmap
+
+## Learning Areas
+
+- Python
+- Java
+- AWS
+- Kafka
+- TypeScript
+- React
+- LLM
+- RAG
+- Vector Databases
+- LangChain
+- LangGraph
+- MCP
+- AI Agents
+- Projects
+- System Design
+- Interview Preparation
+
+""",
+encoding="utf-8"
+)
+
+print("✅ Enterprise AI Engineer folder structure created successfully!")
