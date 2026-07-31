@@ -1,0 +1,20 @@
+Java > Collections
+
+Status: 35%
+
+Completed
+----------
+✔ References
+✔ Assignment vs Copy
+✔ add()
+✔ set()
+✔ Shallow Copy
+
+Mistakes
+--------
+- Thought new ArrayList<>(list) was deep copy.
+- Didn't know set() replaces instead of inserts.
+
+Confidence
+----------
+★★★★☆
